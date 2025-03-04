@@ -3,7 +3,7 @@ I dont like calling this a installation guide as at this point its "here are som
 
 Also because of limitations in pi-gen the project currently only supports building on debian (based) systems that are (relatively) new.
 
-## preparing the environment
+## Preparing the environment
 As any other project this one also has dependencies. To make it easier i wrote a script to automate this which can be run like this:
 
 ```

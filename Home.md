@@ -1,4 +1,5 @@
-# Welcome to the IGL-Informer wiki!
+# TOC
+
 
 ## Project history
 This project started out of necessity as there are no truly open source digital signage solutions for ngo's that fit all our requirements.
